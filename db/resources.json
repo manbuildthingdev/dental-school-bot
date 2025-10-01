@@ -1,0 +1,14 @@
+{
+  "mentor": {
+    "rubric": {
+      "answer": "I found something useful about 'rubric'. <a href='https://dentalschoolguide.com/mentor/rubric-guide' target='_blank'>Rubric Guide</a>",
+      "source": "mentor-resource"
+    }
+  },
+  "customer": {
+    "personal statement": {
+      "answer": "Here's a guide on writing a personal statement. <a href='https://dentalschoolguide.com/lessons/personal-statement' target='_blank'>Personal Statement Lesson</a>",
+      "source": "customer-resource"
+    }
+  }
+}
